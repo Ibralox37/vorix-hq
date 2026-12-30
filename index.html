@@ -470,6 +470,9 @@ main.beben { animation: beben .45s linear 4; }
 @media (max-width: 860px) {
   #community .breit { grid-template-columns: 1fr; }
   .orbit-buehne { max-width: 400px; order: -1; }
+  /* Seit 11 Spielen im Kreis: am Handy etwas kleinere Planeten, sonst decken sie sich zu stark zu */
+  .planet { width: 52px; height: 52px; margin: -26px; }
+  .planet img, .planet .emoji { border-radius: 13px; font-size: 28px; }
   .zeitstrahl .spur { left: 8px; }
   .eintrag, .eintrag:nth-child(odd of .eintrag) { width: 100%; margin-left: 0; padding: 0 0 36px 40px; }
   .eintrag::before, .eintrag:nth-child(odd of .eintrag)::before { left: 1px; right: auto; }
@@ -566,11 +569,12 @@ main.beben { animation: beben .45s linear 4; }
     <h2 class="titel" data-titel><span class="zeile"><span>Ein Studio.</span></span><span class="zeile"><span class="leuchten">Viele Welten.</span></span></h2>
     <p class="untertitel" data-rein style="--verz:.15s">Von der Hundertstelsekunde bis zum Autorennen durch eine ganze Stadt.</p>
     <div class="zahlen">
-      <div class="zahl" data-rein style="--verz:.0s"><b data-zahl="8">0</b><span>Spiele</span></div>
-      <div class="zahl" data-rein style="--verz:.08s"><b data-zahl="5">0</b><span>direkt im Browser</span></div>
+      <div class="zahl" data-rein style="--verz:.0s"><b data-zahl="9">0</b><span>Spiele</span></div>
+      <div class="zahl" data-rein style="--verz:.08s"><b data-zahl="6">0</b><span>direkt im Browser</span></div>
       <div class="zahl" data-rein style="--verz:.16s"><b data-zahl="3">0</b><span>auf Roblox</span></div>
-      <div class="zahl" data-rein style="--verz:.24s"><b data-zahl="235">0</b><span>Automodelle kennt die Spotter-KI</span></div>
-      <div class="zahl" data-rein style="--verz:.32s"><b data-zahl="0" data-nach=" €">0 €</b><span>kostet das Spielen</span></div>
+      <div class="zahl" data-rein style="--verz:.24s"><b data-zahl="2">0</b><span>Apps für jeden Tag</span></div>
+      <div class="zahl" data-rein style="--verz:.32s"><b data-zahl="235">0</b><span>Automodelle kennt die Spotter-KI</span></div>
+      <div class="zahl" data-rein style="--verz:.40s"><b data-zahl="0" data-nach=" €">0 €</b><span>kostet das Spielen</span></div>
     </div>
   </div>
 </section>
@@ -629,7 +633,7 @@ main.beben { animation: beben .45s linear 4; }
     <div>
       <div class="etikett" data-rein>03 — VORIX-KONTO</div>
       <h2 class="titel" data-titel><span class="zeile"><span>Ein Konto.</span></span><span class="zeile"><span class="leuchten">Alle Spiele.</span></span></h2>
-      <p class="untertitel" data-rein style="--verz:.1s">Melde dich mit deinem Vorix-Konto an. Es ist dasselbe Konto wie in Timer-Challange, Vorix Spotter, Jump over the Wall, Vorix Stack und Vorix Loop.</p>
+      <p class="untertitel" data-rein style="--verz:.1s">Melde dich mit deinem Vorix-Konto an. Es ist dasselbe Konto wie in Timer-Challange, Vorix Spotter, Jump over the Wall, Vorix Stack, Vorix Loop und Vorix Schach.</p>
       <ul class="konto-punkte" data-rein style="--verz:.2s">
         <li>Ein Name und ein Passwort für alle Browser-Spiele</li>
         <li>Neue Konten erstellst du in Timer-Challange</li>
@@ -729,42 +733,60 @@ main.beben { animation: beben .45s linear 4; }
       <div class="spur"><i id="spurVoll"></i></div>
 
       <article class="eintrag" data-rein="links"><div class="kasten">
-        <time>15.11.2026</time><h3>🏎️ Nitro City ist online</h3>
-        <p>Rase mit Sportwagen gegen die Zeit durch eine Stadt. Seit Version 1.7 mit Verkehr, Tag und Nacht, Drift, Geister-Auto, Blitzern und Tages-Aufgaben.</p>
-        <div class="schilder"><span class="neu">NEU</span><span class="roblox">Roblox</span></div>
+        <time>29.12.2026</time><h3>🏃 Vorix Fit ist da</h3>
+        <p>Das Crosstrainer-Tagebuch fürs Handy. Training eintragen, Wochenziel setzen und sehen, ob du dich steigerst. Alles bleibt auf deinem Gerät.</p>
+        <div class="schilder"><span class="neu">NEU</span><span>App</span><span>Handy</span></div>
       </div></article>
 
       <article class="eintrag" data-rein="rechts"><div class="kasten">
+        <time>08.12.2026</time><h3>💱 Vorix Cash ist online</h3>
+        <p>Der Währungsrechner: 153 Währungen mit Flagge, Suche und Kursen von heute. Lässt sich als App aufs Handy holen.</p>
+        <div class="schilder"><span>App</span><span>Handy</span></div>
+      </div></article>
+
+      <article class="eintrag" data-rein="links"><div class="kasten">
+        <time>30.11.2026</time><h3>♞ Vorix Schach ist online</h3>
+        <p>Acht Bots vom Anfänger bis zum Meister, eine eigene Elo-Zahl und nach jeder Partie eine Analyse. Mit Vorix-Konto.</p>
+        <div class="schilder"><span>Browser</span><span>Vorix-Konto</span></div>
+      </div></article>
+
+      <article class="eintrag" data-rein="rechts"><div class="kasten">
+        <time>15.11.2026</time><h3>🏎️ Nitro City ist online</h3>
+        <p>Rase mit Sportwagen gegen die Zeit durch eine Stadt. Seit Version 1.7 mit Verkehr, Tag und Nacht, Drift, Geister-Auto, Blitzern und Tages-Aufgaben.</p>
+        <div class="schilder"><span class="roblox">Roblox</span><span>Rennen</span></div>
+      </div></article>
+
+      <article class="eintrag" data-rein="links"><div class="kasten">
         <time>24.10.2026</time><h3>✦ Die Community VORIX HQ ist da</h3>
         <p>Die offizielle VORIX-Community auf Roblox. Wer beitritt, bekommt in Pancake Obby 5 Gratis-Skips.</p>
         <div class="schilder"><span class="roblox">Roblox</span><span>Community</span></div>
       </div></article>
 
-      <article class="eintrag" data-rein="links"><div class="kasten">
+      <article class="eintrag" data-rein="rechts"><div class="kasten">
         <time>24.10.2026</time><h3>⚽ Knee Slide Legends 4.0</h3>
         <p>Das große Update bringt Tages-Aufgaben. Seit Version 3.6 steht außerdem ein echter Torwart im Tor, der auch mal hält.</p>
         <div class="schilder"><span class="roblox">Roblox</span><span>Update</span></div>
       </div></article>
 
-      <article class="eintrag" data-rein="rechts"><div class="kasten">
+      <article class="eintrag" data-rein="links"><div class="kasten">
         <time>11.10.2026</time><h3>⚽ Knee Slide Legends startet</h3>
         <p>Schieß ein Tor, rutsch auf den Knien zur Legende und bau deinen vermüllten Bolzplatz zum Stadion aus.</p>
         <div class="schilder"><span class="roblox">Roblox</span><span>Fußball</span></div>
       </div></article>
 
-      <article class="eintrag" data-rein="links"><div class="kasten">
+      <article class="eintrag" data-rein="rechts"><div class="kasten">
         <time>08.10.2026</time><h3>👤 Konto oder Gast</h3>
         <p>Jump over the Wall, Vorix Stack, Vorix Loop und Vorix Spotter fragen jetzt am Anfang: Anmelden, neues Konto oder als Gast spielen.</p>
         <div class="schilder"><span>Browser</span><span>Vorix-Konto</span></div>
       </div></article>
 
-      <article class="eintrag" data-rein="rechts"><div class="kasten">
+      <article class="eintrag" data-rein="links"><div class="kasten">
         <time>07.10.2026</time><h3>🚀 Drei Spiele an einem Tag</h3>
         <p>Jump over the Wall, Vorix Stack und Vorix Loop gehen online. Dazu kommt die VORIX-App mit allen Spielen, QR-Codes und Teilen-Knopf.</p>
         <div class="schilder"><span>Browser</span><span>App</span></div>
       </div></article>
 
-      <article class="eintrag" data-rein="links"><div class="kasten">
+      <article class="eintrag" data-rein="rechts"><div class="kasten">
         <time>07.10.2026</time><h3>📸 Vorix Spotter ist online</h3>
         <p>Fotografiere echte Autos und die KI erkennt sie, sogar das genaue Modell. Sammle Sticker für dein Album.</p>
         <div class="schilder"><span>Handy</span><span>KI</span></div>
@@ -809,9 +831,9 @@ main.beben { animation: beben .45s linear 4; }
       <div class="frage" data-rein><button aria-expanded="false">Was kostet das?<span class="plus"></span></button>
         <div class="antwort"><div><p>Alle VORIX-Spiele kannst du kostenlos spielen. Die Browser-Spiele laufen einfach im Browser, auf dem PC und auf dem Handy.</p></div></div></div>
       <div class="frage" data-rein style="--verz:.05s"><button aria-expanded="false">Was ist das Vorix-Konto?<span class="plus"></span></button>
-        <div class="antwort"><div><p>Ein Konto für alle Browser-Spiele. Du erstellst es in <a href="https://ibralox37.github.io/Timer-/" target="_blank" rel="noopener">Timer-Challange</a>. Mit demselben Namen und Passwort meldest du dich auch in Vorix Spotter, Jump over the Wall, Vorix Stack und Vorix Loop an. Du kannst aber auch einfach als Gast spielen.</p></div></div></div>
+        <div class="antwort"><div><p>Ein Konto für alle Browser-Spiele. Du erstellst es in <a href="https://ibralox37.github.io/Timer-/" target="_blank" rel="noopener">Timer-Challange</a>. Mit demselben Namen und Passwort meldest du dich auch in Vorix Spotter, Jump over the Wall, Vorix Stack, Vorix Loop und Vorix Schach an. Du kannst aber auch einfach als Gast spielen.</p></div></div></div>
       <div class="frage" data-rein style="--verz:.1s"><button aria-expanded="false">Brauche ich Roblox?<span class="plus"></span></button>
-        <div class="antwort"><div><p>Nur für Pancake Obby, Knee Slide Legends und Nitro City. Die anderen fünf Spiele brauchen nichts außer einem Browser.</p></div></div></div>
+        <div class="antwort"><div><p>Nur für Pancake Obby, Knee Slide Legends und Nitro City. Die anderen sechs Spiele und die beiden Apps brauchen nichts außer einem Browser.</p></div></div></div>
       <div class="frage" data-rein style="--verz:.15s"><button aria-expanded="false">Kann ich VORIX aufs Handy holen?<span class="plus"></span></button>
         <div class="antwort"><div><p>Ja, mit der <a href="https://ibralox37.github.io/" target="_blank" rel="noopener">VORIX-App</a>. iPhone: in Safari auf „Teilen“ und dann „Zum Home-Bildschirm“. Android: in Chrome auf ⋮ und dann „App installieren“.</p></div></div></div>
       <div class="frage" data-rein style="--verz:.2s"><button aria-expanded="false">Wie zeige ich ein Spiel meinen Freunden?<span class="plus"></span></button>
@@ -888,13 +910,23 @@ const SPIELE = [
   { name: 'Vorix Loop', emoji: '➰', art: 'browser', bild: GH + 'vorix-loop/icon-192.png', url: GH + 'vorix-loop/',
     schilder: ['Browser', 'Combos', '👤 Vorix-Konto'],
     text: 'Zieh mit deinem Kometen Kreise um die Gegner und fang sie ein. Je mehr in einem Kreis, desto mehr Punkte. Wellen, Bomben und Bosse.' },
+  { name: 'Vorix Schach', emoji: '♞', art: 'browser', bild: GH + 'vorix-schach/icon-192.png', url: GH + 'vorix-schach/', neu: true,
+    schilder: ['Browser', 'Bots', '👤 Vorix-Konto'],
+    text: 'Spiel Schach gegen acht Bots, vom Anfänger bis zum Meister. Du bekommst eine eigene Elo-Zahl und nach jeder Partie eine Analyse.' },
+  /* app: true = keine Spiele, sondern Helfer. Knopf heißt ÖFFNEN, und im Quiz kommen sie nicht heraus. */
+  { name: 'Vorix Cash', emoji: '💱', art: 'browser', app: true, bild: GH + 'vorix-cash/icon-192.png', url: GH + 'vorix-cash/', neu: true,
+    schilder: ['App', 'Handy', 'Rechner'],
+    text: 'Der Währungsrechner: zwei Währungen wählen, Betrag eintippen, fertig. 153 Währungen mit Flagge und Kursen von heute.' },
+  { name: 'Vorix Fit', emoji: '🏃', art: 'browser', app: true, bild: GH + 'vorix-fit/icon-192.png', url: GH + 'vorix-fit/', neu: true,
+    schilder: ['App', 'Handy', 'Training'],
+    text: 'Das Crosstrainer-Tagebuch: Training eintragen und sehen, wie die Woche läuft. Wochenziel, Durchschnitt und Serie. Alles bleibt auf deinem Gerät.' },
   { name: 'Pancake Obby', emoji: '🥞', art: 'roblox', bild: null, url: 'https://www.roblox.com/de/games/102227354265210/Pancake-Obby',
     schilder: ['Parcours'],
     text: 'Der Hindernis-Parcours mit dem Mini-Pfannkuchen. Community-Mitglieder bekommen 5 Gratis-Skips.' },
   { name: 'Knee Slide Legends', emoji: '⚽', art: 'roblox', bild: GH + 'knee-slide-legends.png', url: 'https://www.roblox.com/de/games/133866118110231/Knee-Slide-Legends',
     schilder: ['Fußball'],
     text: 'Schieß ein Tor am Torwart vorbei und rutsch auf den Knien zur Legende. Bau deinen vermüllten Bolzplatz zum Stadion aus.' },
-  { name: 'Nitro City', emoji: '🏎️', art: 'roblox', bild: GH + 'nitro-city.png', url: 'https://www.roblox.com/de/games/87137245101629/Nitro-City', neu: true,
+  { name: 'Nitro City', emoji: '🏎️', art: 'roblox', bild: GH + 'nitro-city.png', url: 'https://www.roblox.com/de/games/87137245101629/Nitro-City',
     schilder: ['Rennen'],
     text: 'Rase mit Sportwagen durch eine riesige Stadt und fahr gegen die Zeit. Hol dir Medaillen, tune Motor, Turbo und Nitro.' },
 ];
@@ -937,7 +969,7 @@ SPIELE.forEach((s, i) => {
   oben.append(kopf);
   const los = el('a', 'knopf voll los magnet');
   los.href = s.url; los.target = '_blank'; los.rel = 'noopener';
-  los.append(el('span', 'inner', s.art === 'roblox' ? '▶ AUF ROBLOX ↗' : '▶ SPIELEN ↗'));
+  los.append(el('span', 'inner', s.art === 'roblox' ? '▶ AUF ROBLOX ↗' : s.app ? '▶ ÖFFNEN ↗' : '▶ SPIELEN ↗'));
   k.append(oben, el('p', '', s.text), los);
   karte.append(k);
   rein.append(karte);
@@ -1662,17 +1694,18 @@ let letzteZeit = 0;
 (function quiz() {
   const feld = document.getElementById('quizFeld'), punkteBox = document.getElementById('quizPunkte');
   // Jede Antwort gibt Punkte für bestimmte Spiele. Das Spiel mit den meisten Punkten gewinnt.
-  // (Geprüft: Jedes der 8 Spiele kann herauskommen.)
+  // (Geprüft: Jedes der 9 Spiele kann herauskommen. Die Apps Cash und Fit bekommen keine Punkte.)
   const FRAGEN = [
     { f: 'Wo spielst du am liebsten?', a: [
       ['📱 Am Handy', { 'Vorix Spotter': 2, 'Vorix Stack': 2, 'Vorix Loop': 1 }],
-      ['💻 Am PC im Browser', { 'Timer-Challange': 1, 'Jump over the Wall': 2, 'Vorix Loop': 1 }],
+      ['💻 Am PC im Browser', { 'Timer-Challange': 1, 'Jump over the Wall': 2, 'Vorix Loop': 1, 'Vorix Schach': 2 }],
       ['🎮 Auf Roblox', { 'Pancake Obby': 2, 'Knee Slide Legends': 2, 'Nitro City': 2 }] ] },
     { f: 'Was magst du am meisten?', a: [
       ['🏎️ Schnelle Autos', { 'Nitro City': 3, 'Vorix Spotter': 2 }],
       ['⚽ Fußball', { 'Knee Slide Legends': 3 }],
       ['🦘 Springen und Geschick', { 'Jump over the Wall': 3, 'Pancake Obby': 2, 'Vorix Stack': 1 }],
-      ['⏱️ Im richtigen Moment drücken', { 'Timer-Challange': 3, 'Vorix Stack': 2 }] ] },
+      ['⏱️ Im richtigen Moment drücken', { 'Timer-Challange': 3, 'Vorix Stack': 2 }],
+      ['♟️ Nachdenken und Taktik', { 'Vorix Schach': 3 }] ] },
     { f: 'Wie spielst du?', a: [
       ['⚡ Kurz und schnell zwischendurch', { 'Vorix Stack': 2, 'Timer-Challange': 2 }],
       ['🔥 Ich jage Punkte und Combos', { 'Vorix Loop': 4, 'Jump over the Wall': 1 }],
@@ -1708,7 +1741,7 @@ let letzteZeit = 0;
   function ergebnisZeigen() {
     punkteMalen();
     let sieger = SPIELE[0], max = -1;
-    SPIELE.forEach(s => { const p = punkte[s.name] || 0; if (p > max) { max = p; sieger = s; } });
+    SPIELE.filter(s => !s.app).forEach(s => { const p = punkte[s.name] || 0; if (p > max) { max = p; sieger = s; } });
     const box = el('div', 'quiz-ergebnis');
     box.append(el('div', 'quiz-klein', 'DEIN SPIEL IST'));
     const zeile = el('div', 'quiz-sieger');
