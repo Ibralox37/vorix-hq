@@ -75,6 +75,9 @@
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html { scroll-behavior: smooth; }
 html, body { margin: 0; }
+/* Kein Heranzoomen per Doppeltippen am iPhone (30.12.2026, derselbe Fehler wie bei Vorix Schach). Mit zwei Fingern zoomen geht weiter. */
+html { touch-action: manipulation; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body, button, a, label, input, select, textarea { touch-action: manipulation; }
 body {
   background: var(--dunkel); color: #fff; font-family: var(--rajdhani); font-size: 18px; line-height: 1.5;
   overflow-x: hidden;
